@@ -6,6 +6,8 @@ The website presents the organisation, its departments, programme activities, ar
 
 **Repository:** https://github.com/christopher-mulenga/mulenga-corps
 
+**Live website:** https://christopher-mulenga.github.io/mulenga-corps/index.html
+
 ---
 
 ## Project overview
@@ -134,13 +136,13 @@ These measures provide a foundation, but they do not replace testing with keyboa
 
 The contact form is located in `contact.html` and its validation and submission logic is in `assets/js/main.js`.
 
-**Configuration required:** the current form action is a placeholder:
+The contact form is configured to submit to the following Formspree endpoint:
 
-```html
-https://formspree.io/f/your-form-id
+```text
+https://formspree.io/f/xjyrodlp
 ```
 
-Replace `your-form-id` with the actual Formspree form identifier before expecting messages to be delivered. Until a valid endpoint is configured and tested, visitors should use the published phone, email or WhatsApp contact details instead.
+The endpoint is present in `contact.html`. A successful delivery has not been independently verified, so submit a test message and confirm that it appears in the Formspree dashboard and reaches the configured recipient email.
 
 ## Running the website locally
 
